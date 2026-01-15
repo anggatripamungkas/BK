@@ -1,0 +1,9 @@
+**Admin**
+
+- Email: `admin@gmail.com`
+- Password: `password`
+
+**User**
+
+- Email: `user@gmail.com`
+- Password: `password`
