@@ -7,3 +7,5 @@
 
 - Email: `user@gmail.com`
 - Password: `password`
+
+https://www.notion.so/WBK-2025-Ticketing-App-2e08d8819df1801a8409dbe948fc17f9
